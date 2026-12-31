@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 907c12579810f56439180a1e28ebc820, type: 3}
+  m_Name: CityPalette
+  m_EditorClassIdentifier: 
+  entries:
+  - key: ground
+    material: {fileID: 2100000, guid: 8509c09437d5bae4aaaa3fcf909de01d, type: 2}
+  - key: road
+    material: {fileID: 2100000, guid: 4291a27299cabcc4bb8c528a44c568e9, type: 2}
+  - key: sidewalk
+    material: {fileID: 2100000, guid: 637062641c550a445b01796a15a5e121, type: 2}
+  - key: curb
+    material: {fileID: 2100000, guid: 3581018239360b443987070e03d3a31b, type: 2}
+  - key: laneMarking
+    material: {fileID: 2100000, guid: 717265ec585ea8745af126f5f0389578, type: 2}
+  - key: edgeMarking
+    material: {fileID: 2100000, guid: c7c1f5d544c56db448673943b65bd06b, type: 2}
+  - key: crosswalk
+    material: {fileID: 2100000, guid: 3f0a49ba98cf14f47947bd115a62e90e, type: 2}
+  - key: parkingLot
+    material: {fileID: 2100000, guid: 0622b67928d528b43ac9bcd3ec7dc347, type: 2}
+  - key: parkingStripe
+    material: {fileID: 2100000, guid: 41d63ba1f37360147ba2c8d2ecbef345, type: 2}
+  - key: bldResidential
+    material: {fileID: 2100000, guid: 5b428999db276374ebbc2adbf7dc87b1, type: 2}
+  - key: bldCommercial
+    material: {fileID: 2100000, guid: 39810c512fe62cc47a6d431b79b54ec4, type: 2}
+  - key: bldIndustrial
+    material: {fileID: 2100000, guid: f6f1ebdb82b1cfc43984d4274e75dbdc, type: 2}
+  - key: bldHospital
+    material: {fileID: 2100000, guid: c65f6bbc106c31c499e2a11de2dae014, type: 2}
+  - key: bldPolice
+    material: {fileID: 2100000, guid: 7707698922a619e43b1aa77e1abf0d21, type: 2}
+  - key: bldFire
+    material: {fileID: 2100000, guid: 05231e0f951570a48bdabc71a826d8a9, type: 2}
+  - key: roof
+    material: {fileID: 2100000, guid: 841b732d9d57c7b4287f380916daf6dc, type: 2}
+  - key: roofAccent
+    material: {fileID: 2100000, guid: a348d8dbd1b23794cb1c2cb02a3ac600, type: 2}
+  - key: medicalRed
+    material: {fileID: 2100000, guid: 00b77d8fdb6bf8e4f8cd822641ff670b, type: 2}
+  - key: garageDoor
+    material: {fileID: 2100000, guid: e6325618f259a9c44b972a9c6bf248b9, type: 2}
+  - key: chimney
+    material: {fileID: 2100000, guid: d2cc119bf3853c540b4d591f1248afcf, type: 2}
+  - key: helipad
+    material: {fileID: 2100000, guid: 987b0e3b93e483a499237127b778d741, type: 2}
+  - key: white
+    material: {fileID: 2100000, guid: e163772f93822904fb5cc1166776caf6, type: 2}
+  - key: grass
+    material: {fileID: 2100000, guid: 8ea4ab88098b4ca4db13198005cbfc66, type: 2}
+  - key: parkPath
+    material: {fileID: 2100000, guid: 93fd7ec0378fe7b44956fb5443365521, type: 2}
+  - key: water
+    material: {fileID: 2100000, guid: 3fb23bd5fac82a4408b53b30aab81746, type: 2}
+  - key: treeTrunk
+    material: {fileID: 2100000, guid: e139e4259ea9f0447be03c493e108173, type: 2}
+  - key: treeLeaves
+    material: {fileID: 2100000, guid: 6e58d5a0ee4110b4f8f5621504a20ef8, type: 2}
+  - key: treeLeaves2
+    material: {fileID: 2100000, guid: 8a173205599d8a3499b0b52301370bec, type: 2}
+  - key: pole
+    material: {fileID: 2100000, guid: d02448ecf888b764f8b19bc781fea7d3, type: 2}
+  - key: lampOn
+    material: {fileID: 2100000, guid: 4a0c29b3beb5a30498abc1502d7d0e72, type: 2}
+  - key: lampOff
+    material: {fileID: 2100000, guid: 6a4f942f015dfd44889101f81efb3141, type: 2}
+  - key: signalHead
+    material: {fileID: 2100000, guid: 8de9f3531c6cc47449afac2ec850dfcb, type: 2}
+  - key: sigRedOn
+    material: {fileID: 2100000, guid: 38b1f3953600ab042a7935dbf2607690, type: 2}
+  - key: sigRedOff
+    material: {fileID: 2100000, guid: 64999a206b0f4804eafa2e373c39614d, type: 2}
+  - key: sigYellowOn
+    material: {fileID: 2100000, guid: de2e587975c2a08428f90c3477fbc143, type: 2}
+  - key: sigYellowOff
+    material: {fileID: 2100000, guid: 64adc83aba4cb334eb4f37d477a01a55, type: 2}
+  - key: sigGreenOn
+    material: {fileID: 2100000, guid: a1fd4bd48b2cfa94f96affc5bb5f5862, type: 2}
+  - key: sigGreenOff
+    material: {fileID: 2100000, guid: c171f9337081e9843b375a61ea10ee82, type: 2}
+  - key: signBlue
+    material: {fileID: 2100000, guid: 8810628734ca88743b0c10f6d224cc58, type: 2}
+  - key: signRed
+    material: {fileID: 2100000, guid: 44dc7af6b10ae8342947b9b07d2ff584, type: 2}
+  - key: bench
+    material: {fileID: 2100000, guid: 1a3cf4ca6220fe142b8ee0da118c9807, type: 2}
+  - key: pedestrian
+    material: {fileID: 2100000, guid: e780f95e28935394190087394c181463, type: 2}
+  - key: pedestrian2
+    material: {fileID: 2100000, guid: b3a05dd6dcc50e649bcbb41fa5884f53, type: 2}
+  - key: pedestrian3
+    material: {fileID: 2100000, guid: 855637af033186646b040a264ec17209, type: 2}
+  - key: car0
+    material: {fileID: 2100000, guid: 89965150f143b0e4d9768abd13d2d4b9, type: 2}
+  - key: car1
+    material: {fileID: 2100000, guid: 96a5325ff13edef42b23ff07260394a6, type: 2}
+  - key: car2
+    material: {fileID: 2100000, guid: e40a13a9ebeb9564280204ccacf3d88a, type: 2}
+  - key: car3
+    material: {fileID: 2100000, guid: d81c623fdd3a77a41b8acad20d5ce61f, type: 2}
+  - key: car4
+    material: {fileID: 2100000, guid: cc9e751061ddd6542ac8acdb4bf18742, type: 2}
+  - key: car5
+    material: {fileID: 2100000, guid: 1cf55083c05176b4da2dd27c8f6ea654, type: 2}
+  - key: bus
+    material: {fileID: 2100000, guid: 085f129dce5254042918f8c824dba1a8, type: 2}
+  - key: truck
+    material: {fileID: 2100000, guid: 4e7ca9ef71a851141a2c7b976d4f1067, type: 2}
+  - key: ambulance
+    material: {fileID: 2100000, guid: 73761b04b7837ab4ab3f3370249d99f1, type: 2}
+  - key: fireTruck
+    material: {fileID: 2100000, guid: 8d345ef076524324c83cf96e39c1000b, type: 2}
+  - key: police
+    material: {fileID: 2100000, guid: dadd896e6b410a54596525c0f1a03e4a, type: 2}
+  - key: vehicleGlass
+    material: {fileID: 2100000, guid: 19ca8f00a383ee547821f80f27c56816, type: 2}
+  - key: tire
+    material: {fileID: 2100000, guid: 7655517a83fc5e54c965ecc46eb0386a, type: 2}
+  - key: headlight
+    material: {fileID: 2100000, guid: a86f56f83579ef7409b5a922051ea298, type: 2}
+  - key: sirenRed
+    material: {fileID: 2100000, guid: 4eec1dbe801f65541a1425c34b903ce6, type: 2}
+  - key: sirenBlue
+    material: {fileID: 2100000, guid: 52df80a240cd11940ae065004ba09314, type: 2}
+  - key: sirenOff
+    material: {fileID: 2100000, guid: 4286672f7fd9007449c1f76d59cc278a, type: 2}
+  - key: markerAccident
+    material: {fileID: 2100000, guid: 4498ac8706fc6dd4cbf8c72572f5f496, type: 2}
+  - key: markerBlocked
+    material: {fileID: 2100000, guid: d2430fcc9888b8146ad68c4d6c532b20, type: 2}
+  - key: markerSignal
+    material: {fileID: 2100000, guid: d0f9befa9e890df418417d832e3f2784, type: 2}
+  - key: markerPollution
+    material: {fileID: 2100000, guid: a699c120cfafea841803c21ea7cb20f3, type: 2}
+  - key: markerEmergency
+    material: {fileID: 2100000, guid: 5d419ca12026f654b9cb9418fbeda767, type: 2}
+  - key: barrier
+    material: {fileID: 2100000, guid: 0edd0522da088ff4cbf4d5f9a22c9563, type: 2}
+  - key: energy0
+    material: {fileID: 2100000, guid: 6c69a39bf4c3eb74dbf91ead70c63dfd, type: 2}
+  - key: energy1
+    material: {fileID: 2100000, guid: b9260638fa4a1c249a1b8e28b715b131, type: 2}
+  - key: energy2
+    material: {fileID: 2100000, guid: 7571bb4d8dfdd2b46aa47c13c8ca524e, type: 2}
+  - key: energy3
+    material: {fileID: 2100000, guid: 223a59c0c4029d24daf7fe12785eda9e, type: 2}
+  - key: energy4
+    material: {fileID: 2100000, guid: 8e367572095f788439f052a91b34161a, type: 2}
+  - key: energy5
+    material: {fileID: 2100000, guid: befd84a8512c65c4e8515ee6a556024f, type: 2}
+  - key: overlay
+    material: {fileID: 2100000, guid: 34bf00215a3631a4b9e26c86b1d95ba7, type: 2}

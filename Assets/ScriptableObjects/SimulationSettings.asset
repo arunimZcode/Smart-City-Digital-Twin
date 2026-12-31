@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64bb7ec7b1680ff4aa9e8a2b0f085ef1, type: 3}
+  m_Name: SimulationSettings
+  m_EditorClassIdentifier: 
+  gridColumns: 6
+  gridRows: 6
+  blockSpacing: 48
+  roadWidth: 12
+  sidewalkWidth: 3
+  laneOffset: 2.4
+  driveOnLeft: 0
+  seed: 2027
+  initialVehicles: 80
+  maxVehicles: 180
+  spawnBatch: 10
+  carSpeedKmh: 50
+  busSpeedKmh: 40
+  truckSpeedKmh: 40
+  emergencySpeedKmh: 72
+  busShare: 0.1
+  truckShare: 0.08
+  downtownTripShare: 0.55
+  simulationStep: 0.05
+  defaultSimSpeed: 1
+  maxSimSpeed: 8
+  baselineGreen: 14
+  yellowTime: 3
+  allRedTime: 1
+  minGreen: 6
+  maxGreen: 30
+  aqiWarningThreshold: 200
+  aqiCriticalThreshold: 300
+  timeOfDayEnabled: 1
+  startHour: 17.5
+  dayLengthMinutes: 12
+  ambulances: 2
+  fireTrucks: 2
+  policeCars: 2
+  onSceneSeconds: 12
+  autoResolveAfterResponse: 0
+  sampleInterval: 1
+  chartPoints: 120
+  forecastHorizonSeconds: 30
+  abTestSeconds: 120
+  abWarmupSeconds: 25
+  abTestSpeed: 8
+  useExternalService: 0
+  externalServiceUrl: http://127.0.0.1:5000

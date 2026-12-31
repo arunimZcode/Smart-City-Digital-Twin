@@ -1,0 +1,5 @@
+﻿<Solution>
+  <Project Path="SmartCity.Runtime.csproj" />
+  <Project Path="SmartCity.Tests.EditMode.csproj" />
+  <Project Path="SmartCity.Editor.csproj" />
+</Solution>
